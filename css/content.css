@@ -1,0 +1,57 @@
+#profileContentDiv {
+    background-color: #fbfbfb;
+    border: 1px solid rgb(104, 101, 101);
+    padding: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+#profileDiv {
+    background-color: #cccccc;
+    border: 2px solid rgb(104, 101, 101);
+    padding: 20px;
+    display: flex;
+    /*ortaladım */
+    flex-direction: column;
+    /*Alt alta gelmesini sağladım */
+    align-items: center;
+    /*ortaladım */
+    justify-content: center;
+    /*ortaladım */
+
+}
+
+#profileIMG {
+    border-radius: 50%;
+}
+
+#repoDiv {
+    background-color:#fbfbfb;
+    padding: 10px;
+    border: 1px solid rgb(104, 101, 101);
+
+}
+
+#PastDiv {
+    background-color: #fbfbfb;
+    padding: 10px;
+    border: 1px solid rgb(104, 101, 101);
+}
+
+#informationID {
+    background-color:#fbfbfb;
+    padding: 10px;
+    border: 1px solid rgb(104, 101, 101);
+
+}
+
+#contactHeader {
+    display: flex;
+    justify-content: center;
+}
+
+#contactInformation {
+     display: flex;
+    justify-content: center;
+    gap: 10px;
+}

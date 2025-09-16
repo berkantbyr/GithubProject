@@ -1,0 +1,41 @@
+#githublogo {
+    width: 90px;
+    height: 90px;
+
+}
+
+#header {
+    background-color: #fbfbfb;
+    border: 1px solid rgb(104, 101, 101);
+    padding: 10px;
+}
+
+.header-tittle {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+#search-wrapper {
+    background-color:#fbfbfb;
+    border: 1px solid rgb(104, 101, 101);
+    padding: 10px;
+}
+
+#button1 {
+    color: aliceblue;
+}
+
+#button2 {
+    color: aliceblue;
+}
+
+#PastheaderID{
+    display: flex;
+    flex-direction: row;
+}
+
+#clearButton{
+    margin-left: 20px;
+    
+    
+}
