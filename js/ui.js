@@ -13,12 +13,17 @@ class UI {
         // Listeyi yeniden doldurmadan önce temizle
         this.searchedUsers.innerHTML="";
         if(users!=null && users.length>0){
+            let rows = "";
             users.forEach(user =>{
-                const li=document.createElement("li");
-                li.className="list-group-item";
-                li.textContent=user;
-                this.searchedUsers.appendChild(li);
-            })
+                rows += `\n                        <tr>\n                            <td>${user}</td>\n                        </tr>`;
+            });
+            this.searchedUsers.innerHTML = `
+                <table class="table table-dark table-striped">
+                    <tbody>
+                        ${rows}
+                    </tbody>
+                </table>
+            `;
         }
     }
     addUserProfileToUI(user) {
